@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Website Security Checker for small businesses</title>
+<meta name="description" content="A free, passive security check for small business websites, explained in plain words, with step-by-step fixes for the platform the site runs on.">
+<meta property="og:title" content="Website Security Checker for small businesses">
+<meta property="og:description" content="A free, passive security check for small business websites, in plain words, with step-by-step fixes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Claude Builders Club project</p>
+    <h1>Website Security Checker <span>for small businesses</span></h1>
+    <p class="lead">Most small businesses never find out their website is easy to fake, spoof or break into until
+      something goes wrong. This checker looks at a website the way any visitor could, explains what it finds in
+      plain words, and shows exactly where to click to fix it.</p>
+    <p class="badges"><span>Passive only</span><span>Plain-language reports</span><span>Fixes for your platform</span><span>PDF download</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What it checks</h2>
+    <div class="cards">
+      <article><h3>Secure connection</h3><p>Whether visitors are moved to HTTPS, whether the certificate is valid, and how soon it expires.</p></article>
+      <article><h3>Security headers</h3><p>The browser instructions that stop clickjacking, content sniffing and many script attacks.</p></article>
+      <article><h3>Email spoofing</h3><p>SPF, DMARC and DKIM records: can someone send emails that look like they come from your business?</p></article>
+      <article><h3>Domain name expiry</h3><p>When your domain name runs out. A lapsed domain takes the website and email down with it.</p></article>
+      <article><h3>Blocklists</h3><p>Whether spam and malware lists (Spamhaus, SURBL) have flagged the domain or its mail servers.</p></article>
+      <article><h3>Known software flaws</h3><p>Visible versions of WordPress, plugins and code libraries, checked against public vulnerability databases.</p></article>
+      <article><h3>Outside companies</h3><p>Every tracker, ad pixel, chat widget and script your pages load, and which ones can read what visitors type.</p></article>
+      <article><h3>Website basics</h3><p>Titles, descriptions, sharing previews, mobile view and accessibility hints that affect how the site is found.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>What owners get</h2>
+    <ul class="ticks">
+      <li><strong>A report ranked by severity</strong> (High, Medium, Low, Info), each finding with why it matters, how to fix it and the evidence.</li>
+      <li><strong>Step-by-step guides for the platform the site runs on</strong>: WordPress, Wix, Shopify, Squarespace, cPanel hosting, Vercel, Netlify, GitHub Pages and Cloudflare, plus the exact DNS records to add at providers such as Cloudflare, GoDaddy and Namecheap.</li>
+      <li><strong>Changes since the last scan</strong>: new problems, fixed problems, and any new outside script, a classic sign of a hacked site.</li>
+      <li><strong>A PDF</strong> to print or send to a web developer.</li>
+      <li><strong>An optional summary in plain words</strong>, written by Claude, in English, Nigerian Pidgin, Yoruba, Hausa, Igbo or French.</li>
+    </ul>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Polite and safe by design</h2>
+      <ul class="ticks">
+        <li>Looks only at what any visitor can see: no logins, no forms, no attack tests.</li>
+        <li>One request per second, follows <code>robots.txt</code>, and stops at once if a site says no.</li>
+        <li>Never requests admin, login, checkout or backup pages.</li>
+        <li>Refuses private and internal network addresses, checked again at every connection.</li>
+        <li>Keeps no page content: only the findings.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Protecting the people who use it</h2>
+      <ul class="ticks">
+        <li>Each person sees only their own reports.</li>
+        <li>Passwords stored only as slow scrypt hashes; lockouts against guessing.</li>
+        <li>Two-step sign-in, required for administrators.</li>
+        <li>Anything taken from a scanned site is shown as plain text, so a hostile site cannot plant links in a report.</li>
+        <li>Daily limits on scans and new accounts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it is built</h2>
+    <p>Python, with Flask for the web interface, SQLite for accounts, dnspython for DNS checks, fpdf2 for PDFs and
+      Claude (Anthropic) for the optional plain-words summary. Domain expiry comes from public registry (RDAP) data and
+      software flaws from OSV.dev. More than 500 automated tests cover the checks, the reports and the security of the app itself.</p>
+  </section>
+
+  <section class="cta">
+    <h2>Try it</h2>
+    <p>The live demo runs from the developer's own computer during demos and pilot tests, so its address changes each time.
+      To get a check of a website you own or manage, contact the developer on GitHub.</p>
+    <p><a class="button" href="https://github.com/ridwan-ha">Contact @ridwan-ha on GitHub</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Built by <a href="https://github.com/ridwan-ha">@ridwan-ha</a> for the Claude Builders Club. Only check websites you own or have permission to check.</p>
+  </div>
+</footer>
+</body>
+</html>
